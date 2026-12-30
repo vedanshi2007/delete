@@ -1,0 +1,1 @@
+Deployment trigger for GitHub Pages. Site entry point: index.html.
